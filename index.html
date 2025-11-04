@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CiddApp — Atendimento ao Município</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container">
+      <h1 class="brand">CiddApp</h1>
+      <nav>
+        <ul class="nav">
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#saude">Saúde</a></li>
+          <li><a href="#turismo">Turismo</a></li>
+          <li><a href="#coleta">Coleta</a></li>
+          <li><a href="#localizacao">Localização</a></li>
+          <li><a href="#atendimento">Atendimento</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h2>Seu município ao alcance de um clique</h2>
+        <p>Solicite serviços, agende atendimentos, descubra pontos turísticos e acompanhe a coleta de lixo.</p>
+      </div>
+    </section>
+
+    <section id="servicos" class="section">
+      <div class="container">
+        <h2>Solicitação de serviços</h2>
+        <form id="form-servico">
+          <label>Tipo de serviço:
+            <select required>
+              <option>Iluminação pública</option>
+              <option>Limpeza urbana</option>
+              <option>Poda de árvores</option>
+            </select>
+          </label>
+          <label>Endereço:
+            <input type="text" required />
+          </label>
+          <label>Descrição:
+            <textarea required></textarea>
+          </label>
+          <button type="submit">Enviar</button>
+        </form>
+      </div>
+    </section>
+
+    <section id="saude" class="section">
+      <div class="container">
+        <h2>Atendimentos médicos</h2>
+        <form id="form-saude">
+          <label>Nome: <input type="text" required /></label>
+          <label>CPF: <input type="text" required /></label>
+          <label>Unidade:
+            <select required>
+              <option>UBS Central</option>
+              <option>UBS Zona Sul</option>
+            </select>
+          </label>
+          <label>Data: <input type="date" required /></label>
+          <button type="submit">Agendar</button>
+        </form>
+      </div>
+    </section>
+
+    <section id="turismo" class="section">
+      <div class="container">
+        <h2>Pontos turísticos</h2>
+        <ul>
+          <li>Praça Central — espaço histórico e cultural</li>
+          <li>Parque Municipal — trilhas e lazer</li>
+          <li>Museu Local — história e cultura</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="coleta" class="section">
+      <div class="container">
+        <h2>Coleta de lixo</h2>
+        <table>
+          <tr><th>Bairro</th><th>Dias</th><th>Horário</th></tr>
+          <tr><td>Centro</td><td>Seg, Qua, Sex</td><td>07h–11h</td></tr>
+          <tr><td>Zona Sul</td><td>Ter, Qui</td><td>13h–17h</td></tr>
+        </table>
+      </div>
+    </section>
+
+    <section id="localizacao" class="section">
+      <div class="container">
+        <h2>Localização</h2>
+        <p>Paço Municipal — Rua Exemplo, 123, Centro</p>
+        <iframe src="https://www.google.com/maps" width="100%" height="250"></iframe>
+      </div>
+    </section>
+
+    <section id="atendimento" class="section">
+      <div class="container">
+        <h2>Atendimento online</h2>
+        <form id="form-chamado">
+          <label>Assunto: <input type="text" required /></label>
+          <label>Mensagem: <textarea required></textarea></label>
+          <label>E-mail: <input type="email" required /></label>
+          <button type="submit">Enviar chamado</button>
+        </form>
+      </div>
+    </section>
+
+    <section id="contato" class="section">
+      <div class="container">
+        <h2>Contato</h2>
+        <p>Telefone: (43) 0000-0000</p>
+        <p>E-mail: contato@ciddapp.gov.br</p>
+        <form id="form-contato">
+          <label>Nome: <input type="text" required /></label>
+          <label>E-mail: <input type="email" required /></label>
+          <label>Mensagem: <textarea required></textarea></label>
+          <button type="submit">Enviar</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>CiddApp © <span id="ano"></span></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
